@@ -73,8 +73,8 @@ const MobileMenu = ({ activePage, setActivePage, isSidebarOpen, setIsSidebarOpen
 
         {/* Footer Info */}
         <div className="pt-4 border-t border-slate-100 px-2 flex flex-col gap-0.5 mb-2">
-          <p className="text-[10px] text-slate-400 font-medium">Sistem Instrumentasi</p>
-          <p className="text-[9px] text-slate-400 font-mono">© Rolas Agusta N.</p>
+          <p className="text-[10px] text-slate-400 font-medium">Instrumentation System - EL1</p>
+          <p className="text-[9px] text-slate-400 font-mono">© Group II</p>
         </div>
       </div>
     </div>
