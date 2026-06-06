@@ -3,10 +3,10 @@ import { getAnalytics } from "firebase/analytics";
 import { getDatabase } from "firebase/database"; 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBAe0ip6i0fR-xgbrDcVZ_qDvBgkEripKE",
-  authDomain: "pid-fan.firebaseapp.com",
+  apiKey: "INI API",
+  authDomain: "INI AUTH",
   // GUNAKAN URL ASLI SINGAPURA KAMU DI SINI
-  databaseURL: "https://pid-fan-default-rtdb.asia-southeast1.firebasedatabase.app/", 
+  databaseURL: "URL DISINI YA", 
   projectId: "pid-fan",
   storageBucket: "pid-fan.firebasestorage.app",
   messagingSenderId: "1007976525704",
