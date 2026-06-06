@@ -9,14 +9,14 @@
 // =========================================================================
 // KONFIGURASI JARINGAN & KREDENSIAL FIREBASE
 // =========================================================================
-#define WIFI_SSID "12"
-#define WIFI_PASSWORD "12345678"
+#define WIFI_SSID "SSID WIFI KAMU"
+#define WIFI_PASSWORD "PASSWORD KAMOE"
 
 // URL Realtime Database Firebase
-#define FIREBASE_HOST "pid-fan-default-rtdb.asia-southeast1.firebasedatabase.app"
+#define FIREBASE_HOST "HOST DISINI"
 
 // Token Rahasia (Database Secrets) dari Firebase Console
-#define FIREBASE_AUTH "bbpCZ9mMTfW5hFvCjn6fENcqzcz8OZ1SEEpjm5A6"
+#define FIREBASE_AUTH "SECRET TOKEN"
 
 FirebaseData fbdo;
 FirebaseAuth auth;
